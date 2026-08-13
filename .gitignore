@@ -1,0 +1,10 @@
+target/
+.idea/
+.vscode/
+nbproject/private/
+*.iml
+*.log
+.env
+application-local.properties
+src/main/resources/application-local.properties
+config/application-local.properties
